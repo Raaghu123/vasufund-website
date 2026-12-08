@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>VasuFund · Business finance leads for UK brokers</title>
-<meta name="description" content="Every morning VasuFund reads Companies House filings, public contract awards and company accounts, and tells UK commercial finance brokers which healthy trading SMEs are about to need funding.">
-<meta property="og:title" content="VasuFund · Business finance leads for UK brokers">
-<meta property="og:description" content="Call the business before it needs the money: contract wins, growth outrunning cash, new owners and bridging loans coming due, for UK commercial finance brokers.">
+<title>VasuFund · Leads for UK loan and insurance brokers</title>
+<meta name="description" content="VasuFund reads Companies House filings, public contract awards and company accounts every morning, and puts UK loan and insurance brokers in front of small businesses the moment they need them.">
+<meta property="og:title" content="VasuFund · Leads for UK loan and insurance brokers">
+<meta property="og:description" content="We put you in front of businesses the moment they need you: contract wins, new owners, new borrowing and fast growth, every Monday.">
 <meta property="og:url" content="https://vasufund.com/">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://vasufund.com/">
@@ -14,249 +14,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<style>
-/* Layout: a registry-desk landing page. Split hero with a stamped lead slip, an index of
-   Companies House form codes, the checks, a preview of the weekly sheet, one price card. */
-:root {
-  --paper: #F2F5F3;
-  --card: #FFFFFF;
-  --ink: #13201B;
-  --muted: #55645E;
-  --line: #D5DDD8;
-  --chip: #E3ECE7;
-  --tint: #E8EFEB;
-  --accent: #0E6A50;
-  --accent-ink: #FFFFFF;
-  --stamp: #2C43C4;
-  --deep: #0F3B2F;
-  --deep-2: #164A3B;
-  --on-deep: #EAF4EF;
-  --on-deep-muted: #B9D3C8;
-  --on-deep-line: rgba(234, 244, 239, 0.32);
-  --shadow: 0 1px 0 rgba(19, 32, 27, 0.04), 0 22px 44px -26px rgba(19, 32, 27, 0.38);
-  --display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
-  --body: "IBM Plex Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  --radius: 10px;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --paper: #0D1311; --card: #141C19; --ink: #E4EDE9; --muted: #9AA9A3; --line: #26332E;
-    --chip: #1B2924; --tint: #111916; --accent: #46C496; --accent-ink: #05110C; --stamp: #96A4FF;
-    --deep: #0A2A21; --deep-2: #10372B; --on-deep: #EAF4EF; --on-deep-muted: #A9C6BA;
-    --on-deep-line: rgba(234, 244, 239, 0.24);
-    --shadow: 0 1px 0 rgba(0, 0, 0, 0.3), 0 22px 44px -26px rgba(0, 0, 0, 0.7);
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --paper: #0D1311; --card: #141C19; --ink: #E4EDE9; --muted: #9AA9A3; --line: #26332E;
-  --chip: #1B2924; --tint: #111916; --accent: #46C496; --accent-ink: #05110C; --stamp: #96A4FF;
-  --deep: #0A2A21; --deep-2: #10372B; --on-deep: #EAF4EF; --on-deep-muted: #A9C6BA;
-  --on-deep-line: rgba(234, 244, 239, 0.24);
-  --shadow: 0 1px 0 rgba(0, 0, 0, 0.3), 0 22px 44px -26px rgba(0, 0, 0, 0.7);
-  color-scheme: dark;
-}
-
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font-family: var(--body);
-  font-size: 16px;
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-}
-a { color: inherit; }
-:focus-visible { outline: 3px solid var(--stamp); outline-offset: 3px; border-radius: 4px; }
-.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-
-.wrap {
-  max-width: 1120px;
-  margin-inline: auto;
-  padding-left: max(16px, env(safe-area-inset-left, 0px));
-  padding-right: max(16px, env(safe-area-inset-right, 0px));
-}
-section { padding-block: 76px; }
-h1, h2, h3 { font-family: var(--display); color: var(--ink); text-wrap: balance; }
-h2 { font-size: clamp(1.75rem, 3.2vw, 2.45rem); line-height: 1.1; letter-spacing: -0.015em; margin: 0 0 12px; font-weight: 800; }
-h3 { font-size: 1.15rem; line-height: 1.25; margin: 0; font-weight: 600; }
-.intro { color: var(--muted); max-width: 62ch; font-size: 1.06rem; margin: 0 0 36px; }
-.mono { font-family: var(--mono); }
-.label { font-family: var(--mono); font-size: 12px; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); margin: 0; }
-.code {
-  display: inline-block; width: fit-content;
-  font-family: var(--mono); font-size: 12.5px; font-weight: 500; letter-spacing: 0.04em;
-  color: var(--accent); background: var(--chip); border: 1px solid var(--line);
-  padding: 1px 7px; border-radius: 5px; line-height: 1.6;
-}
-
-/* Buttons */
-.btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  padding: 12px 20px; border-radius: 8px; border: 1px solid var(--accent);
-  background: var(--accent); color: var(--accent-ink);
-  font: 600 15px/1.2 var(--body); text-decoration: none; cursor: pointer;
-  transition: transform 0.15s ease, filter 0.15s ease;
-}
-.btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
-.btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
-.btn.small { padding: 8px 14px; font-size: 14px; }
-.btn.light { background: var(--on-deep); color: var(--deep); border-color: var(--on-deep); }
-.btn.ghost-light { background: transparent; color: var(--on-deep); border-color: var(--on-deep-line); }
-
-/* Header */
-.bar { display: flex; align-items: center; gap: 28px; padding-block: 18px; }
-.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 800; font-size: 22px; letter-spacing: -0.01em; }
-.brand .mark {
-  width: 30px; height: 30px; border-radius: 7px; display: grid; place-items: center;
-  background: var(--accent); color: var(--accent-ink); font-size: 17px;
-}
-.bar nav { display: flex; gap: 22px; margin-left: auto; }
-.bar nav a { text-decoration: none; color: var(--muted); font-size: 15px; }
-.bar nav a:hover { color: var(--ink); }
-
-/* Hero */
-.hero { padding-block: 40px 84px; }
-.hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 56px; align-items: center; }
-.hero-grid > *, .two-col > *, .price-grid > *, .trial-grid > * { min-width: 0; }
-.eyebrow { font-family: var(--mono); font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin: 0 0 18px; }
-h1 { font-size: clamp(2.35rem, 4.8vw, 3.85rem); line-height: 1.03; letter-spacing: -0.025em; margin: 0 0 22px; font-weight: 800; }
-.lede { font-size: 1.16rem; color: var(--muted); max-width: 36em; margin: 0 0 30px; }
-.cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
-.facts { list-style: none; padding: 0; margin: 36px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 14px 28px; color: var(--muted); font-size: 14.5px; line-height: 1.4; max-width: 34rem; }
-.facts b { display: block; color: var(--ink); font-family: var(--display); font-size: 1.45rem; font-weight: 800; font-variant-numeric: tabular-nums; }
-
-/* The lead slip */
-.slip {
-  margin: 0; position: relative;
-  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
-  padding: 20px 24px 24px; box-shadow: var(--shadow);
-}
-.slip-head { display: flex; justify-content: space-between; gap: 12px; padding-bottom: 12px; margin-bottom: 16px; border-bottom: 1px dashed var(--line); }
-.stamp {
-  float: right; margin: 2px -4px 12px 14px; transform: rotate(-7deg);
-  border: 2px solid var(--stamp); border-radius: 6px; padding: 7px 11px 6px;
-  box-shadow: inset 0 0 0 2px var(--card), inset 0 0 0 3px var(--stamp);
-  color: var(--stamp); font-family: var(--mono); font-weight: 500; text-transform: uppercase;
-  font-size: 11.5px; letter-spacing: 0.14em; line-height: 1.35; text-align: center;
-  animation: thunk 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.2) 0.35s both;
-}
-.stamp span { display: block; font-size: 10.5px; letter-spacing: 0.1em; opacity: 0.85; }
-@keyframes thunk { from { transform: rotate(-7deg) scale(1.25); opacity: 0.55; } to { transform: rotate(-7deg) scale(1); opacity: 1; } }
-.slip-co { font-size: 1.5rem; line-height: 1.15; margin: 0 0 4px; font-weight: 800; }
-.slip-meta { color: var(--muted); font-size: 14px; margin: 0; }
-.slip dl { clear: both; margin: 18px 0 0; display: grid; gap: 12px; }
-.slip dl > div { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
-.slip dt { font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
-.slip dd { margin: 0; font-size: 15px; }
-.slip .opener { font-style: italic; }
-
-/* Signals */
-.band { background: var(--tint); border-block: 1px solid var(--line); }
-.signals { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-.sig { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; display: flex; flex-direction: column; gap: 10px; }
-.sig p { margin: 0; color: var(--muted); font-size: 15px; }
-.combo { margin: 22px 0 0; color: var(--muted); display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
-.combo b { color: var(--ink); }
-
-/* Checks */
-.two-col { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; align-items: start; }
-.checks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; }
-.checks li { display: flex; gap: 12px; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid var(--line); }
-.checks svg { flex: none; width: 20px; height: 20px; margin-top: 2px; color: var(--accent); }
-
-/* Sheet preview */
-.sheet { border: 1px solid var(--line); border-radius: 12px; background: var(--card); overflow: hidden; box-shadow: var(--shadow); }
-.sheet-bar { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; padding: 11px 16px; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: 12.5px; color: var(--muted); }
-.sheet-bar .dot { width: 10px; height: 10px; border-radius: 2px; background: var(--accent); display: inline-block; margin-right: 6px; vertical-align: -1px; }
-.sheet-scroll { overflow-x: auto; }
-table { border-collapse: collapse; width: 100%; min-width: 820px; font-size: 14.5px; }
-th { text-align: left; font-family: var(--mono); font-weight: 500; font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); background: var(--chip); padding: 11px 14px; border-bottom: 1px solid var(--line); white-space: nowrap; }
-td { padding: 13px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
-tbody tr:last-child td { border-bottom: 0; }
-td small { display: block; color: var(--muted); font-size: 13px; }
-td.when { font-variant-numeric: tabular-nums; white-space: nowrap; }
-td .code { margin-bottom: 4px; }
-.note { color: var(--muted); font-size: 13.5px; margin: 12px 0 0; }
-.match { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; margin-top: 56px; align-items: start; }
-.match > * { min-width: 0; }
-.chips { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.chips li { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 6px 14px; font-size: 14.5px; }
-.match p { margin: 0; color: var(--muted); }
-.match p + p { margin-top: 12px; }
-
-/* Pricing */
-.price-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
-.price-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 30px; box-shadow: var(--shadow); }
-.price { margin: 10px 0 2px; color: var(--muted); }
-.price span { font-family: var(--display); font-weight: 800; font-size: 3.2rem; line-height: 1; color: var(--ink); letter-spacing: -0.02em; margin-right: 6px; font-variant-numeric: tabular-nums; }
-.price-sub { margin: 0 0 20px; color: var(--muted); font-size: 15px; }
-.ticks { list-style: none; padding: 0; margin: 0 0 26px; display: grid; gap: 10px; }
-.ticks li { display: flex; gap: 10px; align-items: flex-start; }
-.ticks svg { flex: none; width: 18px; height: 18px; margin-top: 3px; color: var(--accent); }
-
-/* FAQ */
-.faq { display: grid; gap: 10px; max-width: 820px; }
-.faq details { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 0 20px; }
-.faq summary { cursor: pointer; list-style: none; padding: 17px 0; font-weight: 600; display: flex; justify-content: space-between; gap: 16px; }
-.faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; font-family: var(--mono); color: var(--accent); font-size: 18px; line-height: 1; }
-.faq details[open] summary::after { content: "–"; }
-.faq details p { margin: 0 0 18px; color: var(--muted); max-width: 66ch; }
-
-/* Trial */
-.trial { background: var(--deep); color: var(--on-deep); }
-.trial h2 { color: var(--on-deep); }
-.trial-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
-.trial-copy p { color: var(--on-deep-muted); font-size: 1.08rem; margin: 0; max-width: 46ch; }
-.contact { background: var(--deep-2); border: 1px solid var(--on-deep-line); border-radius: 14px; padding: 26px; }
-.contact .label { color: var(--on-deep-muted); }
-.addr { font-family: var(--mono); font-size: clamp(1.1rem, 2.4vw, 1.45rem); margin: 6px 0 18px; overflow-wrap: anywhere; user-select: all; }
-.contact .row { display: flex; flex-wrap: wrap; gap: 10px; }
-.hint { min-height: 1.4em; margin: 12px 0 0; font-size: 14px; color: var(--on-deep-muted); }
-
-/* Privacy + footer */
-.privacy { padding-block: 56px; }
-.privacy p { color: var(--muted); max-width: 70ch; margin: 0; }
-.privacy p + p { margin-top: 10px; }
-footer { border-top: 1px solid var(--line); }
-.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 28px; padding-block: 26px; font-size: 14px; color: var(--muted); }
-.foot p { margin: 0; }
-
-@media (max-width: 920px) {
-  .hero-grid, .two-col, .price-grid, .trial-grid, .match { grid-template-columns: 1fr; gap: 36px; }
-  .bar nav { display: none; }
-  .bar .btn { margin-left: auto; }
-  .signals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (max-width: 560px) {
-  section { padding-block: 56px; }
-  .hero { padding-block: 24px 60px; }
-  .signals, .checks { grid-template-columns: 1fr; }
-  .slip { padding: 18px 18px 20px; }
-  .slip dl > div { grid-template-columns: 1fr; gap: 2px; }
-  .facts { gap: 14px 24px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .stamp { animation: none; }
-  .btn { transition: none; }
-  .btn:hover { transform: none; }
-}
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#top"><span class="mark" aria-hidden="true">V</span>VasuFund</a>
-    <nav aria-label="Sections">
-      <a href="#signals">What we watch</a>
-      <a href="#get">What you get</a>
+    <a class="brand" href="./" aria-current="page"><span class="mark" aria-hidden="true">V</span>VasuFund</a>
+    <nav aria-label="Pages">
+      <a href="loans.html">For loan brokers</a>
+      <a href="insurance.html">For insurance brokers</a>
+      <a href="#record">Track record</a>
       <a href="#pricing">Pricing</a>
-      <a href="#faq">Questions</a>
     </nav>
     <a class="btn small" href="#trial">Free trial</a>
   </div>
@@ -266,146 +34,103 @@ footer { border-top: 1px solid var(--line); }
   <section class="hero" id="top">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">For UK commercial finance brokers</p>
-        <h1>Call the business before it needs the money.</h1>
-        <p class="lede">Every morning VasuFund reads Companies House filings, public contract awards and company accounts, checks each company is a healthy trading SME, and tells you which ones are about to need funding: what changed and when, who the director is, and which lender is involved.</p>
+        <p class="eyebrow">For UK loan and insurance brokers</p>
+        <h1>We put you in front of businesses the moment they need you.</h1>
+        <p class="lede">Every morning VasuFund reads Companies House filings, public contract awards and company accounts. When a healthy small business wins a contract, changes owner, takes on new borrowing or grows fast, it lands in your weekly sheet: what changed and when, who the director is, and what to say.</p>
         <div class="cta-row">
-          <a class="btn" href="#trial">Start a 2-week free trial</a>
-          <a class="btn ghost" href="#get">See what you get</a>
+          <a class="btn" href="loans.html">I'm a finance broker</a>
+          <a class="btn ghost" href="insurance.html">I'm an insurance broker</a>
         </div>
         <ul class="facts">
           <li><b>Up to 700</b>companies checked each morning</li>
-          <li><b>15–20</b>leads a week for your niche</li>
-          <li><b>3</b>brokers per region and niche</li>
+          <li><b>15–20</b>fresh leads a week for your niche</li>
+          <li><b>4</b>brokers at most per region and niche</li>
         </ul>
       </div>
 
-      <figure class="slip" aria-label="Illustrative example of a VasuFund lead">
+      <figure class="slip" aria-label="Illustrative example of one company seen by both kinds of broker">
         <div class="slip-head">
           <p class="label">Lead · illustrative example</p>
-          <p class="label">Business loans</p>
+          <p class="label">Two reasons to call</p>
         </div>
         <div class="stamp" aria-hidden="true">Contract<br>won<span>18 Nov 2026</span></div>
         <h2 class="slip-co">Example Groundworks Ltd</h2>
         <p class="slip-meta">Groundworks · Leeds · trading 9 years · small-company accounts</p>
         <dl>
           <div><dt>What changed</dt><dd><span class="code">AWARD</span> Won a £420k council contract on 18 Nov</dd></div>
-          <div><dt>Also</dt><dd><span class="code">AA</span> Cash down 45% in its latest accounts while customers owe more</dd></div>
           <div><dt>Director</dt><dd>J. Example, appointed 2016</dd></div>
-          <div><dt>Lender</dt><dd>High-street bank (existing loan)</dd></div>
-          <div><dt>Opener</dt><dd class="opener">"Congratulations on the council contract. Work like that usually has to be funded before the first invoice is paid. Is a 10-minute chat about the options worth it?"</dd></div>
+          <div><dt>Loan broker</dt><dd><b>Working capital</b> to deliver the contract before the first invoice is paid</dd></div>
+          <div><dt>Insurance broker</dt><dd><b>PL, EL and PI</b> at the levels the council sets for its suppliers</dd></div>
         </dl>
       </figure>
     </div>
   </section>
 
-  <section class="band" id="signals">
+  <section class="band" id="who">
     <div class="wrap">
-      <h2>What we watch</h2>
-      <p class="intro">We look for the moment before a business needs money, not the deal it has just done. Every day we read public contract awards, charge filings, owner changes and filed accounts, and rank a company higher when several of them agree.</p>
-      <div class="signals">
-        <article class="sig">
-          <span class="code">AWARD</span>
-          <h3>Public contract won</h3>
-          <p>From Contracts Finder and Find a Tender. The business has work to deliver and costs to fund before the first invoice is paid.</p>
-        </article>
-        <article class="sig">
-          <span class="code">AA</span>
-          <h3>Growth outrunning cash</h3>
-          <p>From its latest accounts: sales or assets up sharply while cash falls and customers owe more. Working capital or invoice finance.</p>
-        </article>
-        <article class="sig">
-          <span class="code">MR01 · 6–18 months</span>
-          <h3>Bridging loan coming due</h3>
-          <p>A short-term property loan still outstanding 6–18 months after it was taken. The exit, a refinance or a sale, still has to be arranged.</p>
-        </article>
-        <article class="sig">
-          <span class="code">PSC01</span>
-          <h3>New owners</h3>
-          <p>A change of control usually means the company's banking and funding get a fresh look.</p>
-        </article>
-      </div>
-      <p class="combo"><span class="code">MR04</span><span>A loan just paid off usually means a deal already done, so on its own it isn't a reason to call. We show it as <b>supporting evidence</b>: the company has room to borrow.</span></p>
-    </div>
-  </section>
-
-  <section id="checks">
-    <div class="wrap two-col">
-      <div>
-        <h2>Every lead passes these checks</h2>
-        <p class="intro">A filing on its own isn't a lead. Before a company reaches your list, we check it's a real, trading small business that a lender would look at.</p>
-      </div>
-      <ul class="checks">
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5l4 4 8-9"/></svg><span>Active, and a limited company, PLC or LLP</span></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5l4 4 8-9"/></svg><span>Trading for at least two years</span></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5l4 4 8-9"/></svg><span>Accounts and confirmation statement not overdue</span></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5l4 4 8-9"/></svg><span>No insolvency history</span></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5l4 4 8-9"/></svg><span>Not dormant, with a director on record</span></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5l4 4 8-9"/></svg><span>Not a finance or holding company</span></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5l4 4 8-9"/></svg><span>No winding-up petition in the Gazette in the last year</span></li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5l4 4 8-9"/></svg><span>Not part of a larger group, and no private-equity lending</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="band" id="get">
-    <div class="wrap">
-      <h2>What you get</h2>
-      <p class="intro">Every Monday, a Google Sheet with the week's leads for your regions and niche. Open it, pick the ones that fit, and pick up the phone.</p>
-      <div class="sheet">
-        <div class="sheet-bar"><span><span class="dot" aria-hidden="true"></span>Your VasuFund sheet</span><span>Week of 30 Nov</span><span>Yorkshire and the Humber</span></div>
-        <div class="sheet-scroll" tabindex="0" role="region" aria-label="Example rows from a weekly lead sheet">
-          <table>
-            <caption class="sr-only">Example rows from a weekly VasuFund lead sheet</caption>
-            <thead>
-              <tr><th scope="col">Company</th><th scope="col">What changed</th><th scope="col">When</th><th scope="col">Director</th><th scope="col">Lender</th><th scope="col">Suggested opener</th></tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Example Groundworks Ltd<small>Groundworks · Leeds</small></td>
-                <td><span class="code">AWARD + AA</span><br>Contract won, cash running down</td>
-                <td class="when">18 Nov</td>
-                <td>J. Example</td>
-                <td>High-street bank</td>
-                <td>"Congratulations on the council contract. Work like that usually has to be funded before the first invoice…"</td>
-              </tr>
-              <tr>
-                <td>Example Lettings Ltd<small>Property letting · York</small></td>
-                <td><span class="code">MR01 · 10 months</span><br>Bridging loan coming due</td>
-                <td class="when">Taken Jan</td>
-                <td>A. Example</td>
-                <td>Bridging lender</td>
-                <td>"Your bridging loan from January will be due soon. If the exit isn't lined up yet…"</td>
-              </tr>
-              <tr>
-                <td>Example Haulage Ltd<small>Road freight · Wakefield</small></td>
-                <td><span class="code">PSC01 + MR04</span><br>New owners, old loan paid off</td>
-                <td class="when">12 Nov</td>
-                <td>S. Example</td>
-                <td>Asset finance lender</td>
-                <td>"With the new owners in and the old finance cleared, most firms review how the fleet is funded…"</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-      <p class="note">Rows shown are illustrative examples, not real companies.</p>
-
-      <div class="match">
-        <div>
-          <h3>Matched to the work you do</h3>
-          <ul class="chips">
-            <li>Property finance</li>
-            <li>Asset finance</li>
-            <li>Invoice finance</li>
-            <li>Business loans</li>
+      <h2>Pick your side of the desk</h2>
+      <p class="intro">The same public records, read for two kinds of broker. Each sheet shows only the reasons that matter to your work.</p>
+      <div class="aud">
+        <a class="aud-card" href="loans.html">
+          <p class="label">For commercial finance brokers</p>
+          <h3>Call before they need the money</h3>
+          <p>Business loans, property and bridging, asset and invoice finance.</p>
+          <ul>
+            <li><span class="code">AWARD</span><span>A public contract to fund</span></li>
+            <li><span class="code">AA</span><span>Growth outrunning cash in the latest accounts</span></li>
+            <li><span class="code">MR01</span><span>A bridging loan coming due</span></li>
+            <li><span class="code">PSC01</span><span>New owners looking again at their banking</span></li>
           </ul>
-        </div>
-        <div>
-          <p>Leads are filtered to your regions and the finance you arrange. Where the company publishes them, you also get its website and phone number.</p>
-          <p>We cap each region and niche at three brokers, so the same names aren't sent to everyone.</p>
-        </div>
+          <span class="go">See what loan brokers get →</span>
+        </a>
+        <a class="aud-card" href="insurance.html">
+          <p class="label">For business insurance brokers</p>
+          <h3>Call when their cover has to change</h3>
+          <p>Liability, professional indemnity, property, fleet and commercial combined.</p>
+          <ul>
+            <li><span class="code">AWARD</span><span>A contract that comes with set cover levels</span></li>
+            <li><span class="code">PSC01</span><span>New owners reviewing every policy</span></li>
+            <li><span class="code">AA</span><span>Growth that outruns their limits</span></li>
+            <li><span class="code">MR01</span><span>New borrowing the lender wants insured</span></li>
+          </ul>
+          <span class="go">See what insurance brokers get →</span>
+        </a>
       </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="intro">No bought lists and no guesswork: every lead comes from a public record dated in the last seven days.</p>
+      <ol class="steps">
+        <li>
+          <h3>We read the public record, every morning</h3>
+          <p>Companies House charges, owners, directors and filed accounts; public contract awards from Contracts Finder and Find a Tender; winding-up petitions in the Gazette.</p>
+        </li>
+        <li>
+          <h3>We keep the healthy, fresh ones</h3>
+          <p>Trading two years or more, filings up to date, no insolvency or petitions, not a holding company. The event behind each lead is from the last seven days.</p>
+        </li>
+        <li>
+          <h3>You get your sheet every Monday</h3>
+          <p>Your regions and niche, best first, with the director, what changed and a suggested opener. A company on your list isn't sent to another customer.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="record">
+    <div class="wrap">
+      <h2>Our first month in numbers</h2>
+      <p class="intro">We started on 9 November 2026 and follow up every company we flag. When one later takes new secured finance at Companies House, it counts here.</p>
+      <div class="stats">
+        <div class="stat"><b>4,036</b><span>companies flagged since 9 Nov</span></div>
+        <div class="stat key"><b>36</b><span>went on to take new secured finance, typically 8 days after our flag</span></div>
+        <div class="stat"><b>753</b><span>fresh finance leads in the last 7 days</span></div>
+        <div class="stat"><b>5,400</b><span>public contract awards read</span></div>
+      </div>
+      <p class="note">Figures to 8 December 2026, from our own records. A new charge at Companies House shows that a company borrowed, not who arranged it.</p>
     </div>
   </section>
 
@@ -421,8 +146,8 @@ footer { border-top: 1px solid var(--line); }
         <p class="price-sub">Locked for six months for the first brokers who join.</p>
         <ul class="ticks">
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5l4 4 8-9"/></svg><span>2-week free trial</span></li>
-          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5l4 4 8-9"/></svg><span>15–20 leads every week</span></li>
-          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5l4 4 8-9"/></svg><span>Your regions and niche only</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5l4 4 8-9"/></svg><span>15–20 fresh leads every week</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5l4 4 8-9"/></svg><span>Your regions and niche, at most 4 brokers each</span></li>
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5l4 4 8-9"/></svg><span>Cancel any time by replying to any email</span></li>
         </ul>
         <a class="btn" href="#trial">Start the free trial</a>
@@ -441,23 +166,15 @@ footer { border-top: 1px solid var(--line); }
         </details>
         <details>
           <summary>How fresh are the leads?</summary>
-          <p>Each lead has a sign from the seven days before your sheet arrives. Bridging loans are flagged while they are 6–18 months old and still outstanding.</p>
-        </details>
-        <details>
-          <summary>Isn't a paid-off loan a deal that's already been done?</summary>
-          <p>Usually, yes. That's why a paid-off loan on its own isn't a lead for us. We lead with what comes before the need: a contract to deliver, growth outrunning cash, new owners, a bridging loan coming due. A paid-off loan is shown alongside, because it tells you the company has room to borrow.</p>
+          <p>The event behind each lead is from the seven days before your sheet arrives. For insurance brokers that means the event that changes the company's cover, not just its latest filing.</p>
         </details>
         <details>
           <summary>Do you contact the businesses?</summary>
           <p>No. We tell you about the business and why the timing is good. You decide whether to call.</p>
         </details>
         <details>
-          <summary>Are you a lender or a broker?</summary>
-          <p>Neither. VasuFund supplies information to brokers. We don't arrange or provide finance.</p>
-        </details>
-        <details>
-          <summary>Can I choose my regions and the work I take on?</summary>
-          <p>Yes. Tell us your regions, your niche and anything you don't touch, and we filter the list to match.</p>
+          <summary>Are you a lender, an insurer or a broker?</summary>
+          <p>None of them. VasuFund supplies information to brokers. We don't arrange or provide finance or insurance.</p>
         </details>
       </div>
     </div>
@@ -467,7 +184,7 @@ footer { border-top: 1px solid var(--line); }
     <div class="wrap trial-grid">
       <div class="trial-copy">
         <h2>Ask for a free trial</h2>
-        <p>Email Raagu with your regions and the finance you arrange. Your first list arrives the following Monday.</p>
+        <p>Email Raagu with your regions and what you arrange or insure. Your first list arrives the following Monday.</p>
       </div>
       <div class="contact">
         <p class="label">Email</p>
@@ -484,7 +201,7 @@ footer { border-top: 1px solid var(--line); }
   <section class="privacy" id="privacy">
     <div class="wrap">
       <h2>Privacy</h2>
-      <p>VasuFund uses information from the public Companies House register, including the names of company directors, to tell brokers about business finance events. To ask what we hold about you, or to be removed from our lists, email raagu@vasufund.com.</p>
+      <p>VasuFund uses information from public records, including the names of company directors, to tell brokers about businesses whose finance or insurance needs have just changed. To ask what we hold about you, or to be removed from our lists, email raagu@vasufund.com.</p>
       <p><a href="privacy.html">Read our full privacy notice</a>.</p>
     </div>
   </section>
@@ -492,35 +209,11 @@ footer { border-top: 1px solid var(--line); }
 
 <footer>
   <div class="wrap foot">
-    <p><b>VasuFund</b> · Business finance leads for UK brokers</p>
+    <p><b>VasuFund</b> · Leads for UK loan and insurance brokers</p>
     <p>Company information from Companies House. Contains public sector information licensed under the Open Government Licence v3.0.</p>
-    <p><a href="privacy.html">Privacy notice</a></p>
+    <p><a href="loans.html">Loan brokers</a><a href="insurance.html">Insurance brokers</a><a href="privacy.html">Privacy notice</a></p>
   </div>
 </footer>
-
-<script>
-(function () {
-  var button = document.getElementById("copy-address");
-  var addr = document.getElementById("addr");
-  var msg = document.getElementById("copy-msg");
-  function selectAddress() {
-    var range = document.createRange();
-    range.selectNodeContents(addr);
-    var sel = window.getSelection();
-    sel.removeAllRanges();
-    sel.addRange(range);
-  }
-  button.addEventListener("click", function () {
-    var text = addr.textContent.trim();
-    function copied() { msg.textContent = "Copied " + text; }
-    function fallback() { selectAddress(); msg.textContent = "Address selected. Press Ctrl+C (or Cmd+C) to copy it."; }
-    try {
-      navigator.clipboard.writeText(text).then(copied, fallback);
-    } catch (e) {
-      fallback();
-    }
-  });
-})();
-</script>
+<script src="site.js"></script>
 </body>
 </html>
